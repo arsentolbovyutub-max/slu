@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    width: 320px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px lightgrey;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card__image-container {
+    position: relative;
+    height: 180px;
+    background: darkgrey;
+}
+
+.card__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card__badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: gold;
+    color: black;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.card__content {
+    padding: 20px;
+}
+
+.card__title {
+    font-size: 18px;
+    color: black;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.card__author {
+    font-size: 14px;
+    color: grey;
+    margin-bottom: 10px;
+}
+
+.card__rating {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.card__stars {
+    color: orange;
+}
+
+.card__reviews {
+    font-size: 12px;
+    color: slategrey;
+}
+
+.card__price-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.card__current-price {
+    font-size: 20px;
+    font-weight: bold;
+    color: black;
+}
+
+.card__old-price {
+    text-decoration: line-through;
+    color: grey;
+    font-size: 14px;
+}
+
+.card__button {
+    width: 100%;
+    padding: 12px;
+    background: dodgerblue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card__button:hover {
+    background: blue;
+}
+
+.card__button:active {
+    transform: scale(0.98);
+}
